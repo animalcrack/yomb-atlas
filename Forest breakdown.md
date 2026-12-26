@@ -1,0 +1,18 @@
+# Forest breakdown
+
+- [Displacement mapping](Atlas-12.md#prompt-1)
+- [Procedural wood grain](Atlas-12.md#prompt-3)
+- [Alpha mask foliage](Atlas-12.md#prompt-9)
+- [Fractal tree growth](Atlas-09.md#prompt-2)
+- [Soft shadows](Atlas-16.md#prompt-9)
+- [Planar reflection illusion](Atlas-17.md#prompt-5)
+- [Flow map distortion](Atlas-17.md#prompt-3)
+- [Unique particle shapes](Atlas-10.md#prompt-1)
+- [Ambient occlusion baking](Atlas-12.md#prompt-7)
+- [Volumetric god rays](Atlas-16.md#prompt-1)
+- [Poisson disk sampling](Atlas-09.md#prompt-3)
+- [Texture splatting](Atlas-12.md#prompt-2)
+- [Turbulence texture](Atlas-12.md#prompt-16)
+- [Edge wear and polish](Atlas-12.md#prompt-11)
+- [Subsurface scattering study](Atlas-16.md#prompt-11)
+- [Global illumination study](Atlas-16.md#prompt-10)

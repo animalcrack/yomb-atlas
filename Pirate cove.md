@@ -1,0 +1,17 @@
+# Pirate cove
+
+- [Procedural wood grain](Atlas-12.md#prompt-3)
+- [Tile color variation](Atlas-12.md#prompt-5)
+- [Peeling paint](Atlas-12.md#prompt-6)
+- [Interior mapping illusion](Atlas-12.md#prompt-10)
+- [Displacement mapping](Atlas-12.md#prompt-1)
+- [Texture splatting](Atlas-12.md#prompt-2)
+- [Alpha mask foliage](Atlas-12.md#prompt-9)
+- [Decal projection](Atlas-12.md#prompt-8)
+- [Physically based rendering](Atlas-12.md#prompt-4)
+- [Soft shadows](Atlas-16.md#prompt-9)
+- [Shallow water caustics](Atlas-17.md#prompt-4)
+- [Planar reflection illusion](Atlas-17.md#prompt-5)
+- [Atmospheric scattering](Atlas-16.md#prompt-5)
+- [Emissive material lighting](Atlas-16.md#prompt-12)
+- [Bioluminescent wakes](Atlas-17.md#prompt-6)
